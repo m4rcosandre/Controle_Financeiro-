@@ -1,0 +1,1 @@
+Sistema de controle financeiro desenvolvido com HTML, CSS e JavaScript puro. A aplicação permite cadastrar receitas e despesas, calcular automaticamente o saldo, listar movimentações, excluir registros e manter os dados salvos no navegador utilizando Local Storage.
