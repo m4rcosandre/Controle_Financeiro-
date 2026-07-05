@@ -1,0 +1,129 @@
+* {
+    margin: 0;    /*Remove as margens que o navegador coloca por padrão.*/
+    padding: 0;   /*Remove os espaçamentos internos padrão.*/
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /*Define a fonte da página.*/
+    background-color: #f4f6f9; /*Cor de fundo.*/
+    color: #333; /*Cor padrão do texto.*/
+}
+
+header{
+    background-color: #2563eb; /*define a cor de fundo.*/
+    color: #ffffff; /*altera a cor do texto.*/
+    text-align: center; /*centraliza o conteúdo horizontalmente.*/
+    padding: 20px; /*cria um espaçamento interno para que o título não fique "colado" nas*/
+}
+
+main {
+    max-width: 1000px; /*Limita a largura máxima do conteúdo. Em telas grandes, isso melhora muito a leitura.*/
+    margin: 30px auto; /*Coloca margem em todos os lados */
+}
+
+#resumofinanceiro {
+    display: flex; /*Serve para deixar um do lado do outro.*/
+    gap: 20px; /*Cria um espaço entre eles(Mais prático do que colocar margin em cada um.)*/
+}
+
+.card {
+    background-color: #ffffff;
+    flex: 1; /*Ocupem o mesmo espaço disponível.*/
+    padding: 20px;
+    border-radius: 10px; /*Arredonda os cantos.*/
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /*Cria uma sombra.*/
+    text-align: center;
+}
+
+.card p {
+    margin-top: 15px;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+#formulario {
+    background-color: #ffffff;
+    margin-top: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#formulario h2 {
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column; /*Um abaixo do outro:*/
+    margin-bottom: 15px;
+}
+
+.campo input,
+.campo select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem; 
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#movimentacao {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+}
+
+thead {
+    background-color: #2563eb;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f6f9;
+}
+
+tbody tr:hover {
+    background-color: #e8eefc;
+}
+
+td button {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: auto;
+}
+
+td button:hover {
+    background-color: #b91c1c;
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Financeiro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>CONTROLE FINANCEIRO</h1>
+
+    </header>
+    <main>
+        <section id="resumofinanceiro">
+            <div class="card">
+                <h2>Saldo</h2>
+                <p id="saldo">R$ 0,00</p>
+            </div>
+            
+            <div class="card">
+                 <h2>Receitas</h2>
+                 <p id="receitas">R$ 0,00</p>
+            </div>
+
+            <div class="card">
+                 <h2>Despesas</h2>
+                 <p id="despesas">R$ 0,00</p>
+            </div>
+        </section>
+        
+        <section id="formulario">
+            <h2>Nova movimentação</h2>
+
+            <form>
+                
+                <div class="campo">
+                    <label for="descricao">Descrição</label>
+                    <input 
+                    type="text"
+                    id="descricao"
+                    placeholder="Ex.: Salário"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="valor">Valor</label>
+                    <input 
+                    type="text"
+                    id="valor"
+                    placeholder="0,00"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo</label>
+                    <select id="tipo">
+                        <option value="receita">Receita</option>
+                        <option value="despesa">Despesa</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="categoria">Categoria</label>
+                    <input 
+                    type="text"
+                    id="categoria"
+                    placeholder="Ex.: Alimentação"
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="data">Data</label>
+                    <input 
+                    type="date"
+                    id="data"
+                    >
+                </div>
+                
+                <button type="submit">Adicionar</button>
+
+            </form>
+
+
+
+
+
+
+        </section>
+        
+        <section id="movimentacao">
+            <h2>Movimentações</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Descrição</th>
+                        <th>Valor</th>
+                        <th>Tipo</th>
+                        <th>Categoria</th>
+                        <th>Data</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="listaMovimentacoes">
+
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/app.js"></script>
+</body>
+</html>
